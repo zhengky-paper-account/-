@@ -1,0 +1,7 @@
+1.| QuickAdd Action | 作用              | 推荐快捷键   |
+  | --------------- | ----------------  | ----------- |
+  | Inbox           | 收集任务/想法      | **Alt + I** |
+  | Today           | 把任务加入 Today   | **Alt + T** |
+  | Capture         | 日记捕捉           | **Alt + C** |
+  | Track           | 开始计时           | **Ctrl + Alt + T** |
+  | Archive Tasks   | 归档 Today & Inbox | **Alt + A** |
